@@ -1,0 +1,279 @@
+/* styles.css */
+
+/* Reset some defaults */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: #f9f9f9;
+    color: #333;
+    padding-bottom: 50px;
+  }
+  
+  .container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+  
+  /* Header and Navigation */
+  
+  header {
+    background-color: #056b05; /* Dark green */
+    color: rgb(253, 249, 249);
+    padding: 20px 0;
+  }
+  
+  header h1 {
+    text-align: center;
+    margin-bottom: 10px;
+    font-weight: 700;
+    font-size: 1.8rem;
+  }
+  
+  nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+  }
+  
+  nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 8px 15px;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+  }
+  
+  nav ul li a:hover,
+  nav ul li a.active {
+    background-color: #056b05; /* Light green */
+    color: #fff;
+  }
+  /* Hero Section Styling */
+.hero-section {
+  text-align: center;
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.hero-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 5%;
+  background-color: rgba(0, 100, 0, 0.3); /* Optional subtle tint */
+  z-index: 10;
+}
+
+.logo {
+  height: 60px; /* Adjust based on your logo */
+  width: auto;
+}
+
+.vote-text {
+  font-size: 2rem;
+  font-weight: bold;
+  color: white;
+  background-color: #d4af37; /* Gold color for "VOTE" */
+  padding: 8px 16px;
+  border-radius: 6px;
+  letter-spacing: 2px;
+}
+
+.hero-image {
+  flex: 2;
+  overflow: hidden;
+  position: relative;
+}
+
+.hero-image img {
+  width: 30%;
+  height: 120%;
+  object-fit: cover;
+  object-position: center top; /* Prevents face from being cut. Try center or center top */
+}
+
+.hero-text {
+  position: relative;
+  background-color: rgba(0, 128, 0, 0.8);
+  color: white;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 20px auto;
+  width: 90%;
+  max-width: 600px;
+  z-index: 2;
+}
+
+.hero-text h2 {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+}
+
+.hero-text .cta {
+  display: inline-block;
+  background-color: #06f312ad; /* Gold button */
+  color: white;
+  padding: 12px 25px;
+  text-decoration: none;
+  font-weight: 700;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+.hero-text .cta:hover {
+  background-color: #b8860b;
+}
+  
+  /* Sections */
+  
+  section {
+    padding: 40px 0;
+  }
+  
+  section h2 {
+    text-align: center;
+    color: #056b05
+    margin-bottom: 25px;
+    font-size: 1.8rem;
+  }
+  
+  section p,
+  section ul {
+    max-width: 700px;
+    margin: 0 auto 20px auto;
+    font-size: 1.1rem;
+    line-height: 1.5;
+  }
+  
+  section ul {
+    list-style-type: disc;
+    padding-left: 20px;
+  }
+  
+  /* Projects and Activities */
+  
+  .project,
+  .activity-post {
+    margin-bottom: 25px;
+    text-align: center;
+  }
+  
+  .project img,
+  .activity-post img,
+  .about img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 6px;
+    margin-top: 10px;
+  }
+  
+  /* About Page Image */
+  
+  .about img {
+    display: block;
+    margin: 0 auto 20px auto;
+  }
+  
+  /* Forms */
+  
+  form {
+    max-width: 500px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 25px 30px;
+    border-radius: 8px;
+  }
+  
+  label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+  }
+  
+  input[type="text"],
+  input[type="email"],
+  input[type="tel"],
+  textarea {
+    width: 100%;
+    padding: 10px 12px;
+    margin-bottom: 15px;
+    border: 1.5px solid #056b05;
+    border-radius: 5px;
+    font-size: 1rem;
+    resize: vertical;
+  }
+  
+  textarea {
+    min-height: 100px;
+  }
+  
+  button {
+    background-color: #056b05;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    border-radius: 6px;
+    font-weight: 700;
+    transition: background-color 0.3s ease;
+  }
+  
+  button:hover {
+    background-color: #056b05;
+  }
+  
+  /* Footer */
+  
+  footer {
+    background-color: #056b05;
+    color: #fff;
+    text-align: center;
+    padding: 15px 0;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+    left: 0;
+  }
+  
+  /* Responsive */
+  
+  @media (max-width: 768px) {
+    nav ul {
+      flex-direction: column;
+      gap: 15px;
+    }
+  
+    .hero-text {
+      padding: 15px 20px;
+      font-size: 1rem;
+    }
+  
+    .hero-text h2 {
+      font-size: 1.4rem;
+    }
+  
+    section p,
+    section ul {
+      width: 90%;
+      margin: 0 auto 20px auto;
+    }
+  
+    form {
+      width: 90%;
+    }
+  }
+  
